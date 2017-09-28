@@ -16,6 +16,9 @@
 ## # L'étude de la base de données se trouve sur ce link:
 [Etude de la base de données](https://github.com/ChirazeHaidar/vc/blob/master/Etude%20Base%20De%20Donn%C3%A9es.md)
 
+## # Architecture du projet, se trouve sur ce link:
+[Architecture](https://docs.google.com/document/d/1F43CVwxrMq8W0hZHvre-7WToTjjVb5rq_aAOFrOg73E/edit)
+
 ## # L'architecture du projet partie Web, se trouve sur ce link:
 [Architecture](https://github.com/ChirazeHaidar/vc/issues/29)
 
