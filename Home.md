@@ -1,6 +1,26 @@
-# VC2
-C'est le projet final de la matière C2
-# Le travail et tous les commits se trouvent dans ce link:
-https://github.com/ChirazeHaidar/vc
-# Le backlog
+# # VC2
+# C'est le projet final de la matière C2
+
+## # Le travail et tous les commits se trouvent sur ce link:
+[Github Link](https://github.com/ChirazeHaidar/vc)
+
+## # Le link vers la dernière version de la partie Web:
+[Version Finale](https://github.com/ChirazeHaidar/vc/tree/master/StockManagement%20Solution)
+
+## # Le link vers la partie android:
+[Android](https://github.com/ayounes3333/GSB-2017-Android)
+
+## # La liste des contributeurs avec quelques explications concernant le projet, se trouvent sur le link suivant:
+[Backlog](https://github.com/ChirazeHaidar/vc/blob/master/Backlog.md)
+
+## # L'étude de la base de données se trouve sur ce link:
+[Etude de la base de données](https://github.com/ChirazeHaidar/vc/blob/master/Etude%20Base%20De%20Donn%C3%A9es.md)
+
+## # L'architecture du projet partie Web, se trouve sur ce link:
+[Architecture](https://github.com/ChirazeHaidar/vc/issues/29)
+
+
+
+## # 
+
 
