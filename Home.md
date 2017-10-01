@@ -22,8 +22,8 @@
 ## # L'architecture du projet partie Web, se trouve sur ce link:
 [Architecture](https://github.com/ChirazeHaidar/vc/issues/29)
 
-
-
-## # 
+## # Le service déployé: 
+[Service URL](http://35.194.131.184:8090/StockManagement.Services/webresources/application.wadl)
+[Web URL](http://35.194.131.184:8090/StockManagement.Web)
 
 
