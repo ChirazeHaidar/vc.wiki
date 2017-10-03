@@ -1,4 +1,4 @@
-# # VC2
+#  VC2
 # C'est le projet final de la matière C2
 
 ## # Le travail et tous les commits se trouvent sur ce link:
